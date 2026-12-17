@@ -5,14 +5,17 @@ location: Kanagawa, Japan
 motto: Embrace Curiosity, Seek Adventure, Live Excitedly
 links:
   - title: Instagram
-    icon: 📷
+    icon: instagram
     url: https://www.instagram.com/nichiyoshi_jp/
   - title: My photos on Unsplash
-    icon: 🖼️
+    icon: camera
     url: https://unsplash.com/@nichiyoshi
   - title: Blog on note
-    icon: 📝
+    icon: note
     url: https://note.com/nichiyoshi
+  - title: 7trails ラジオ練 Podcast Interview
+    icon: podcast
+    url: https://podcasters.spotify.com/pod/show/7tarils/episodes/epi83-Kilimanjaro-Trail-Run-Ultra-e2e3ruv
   - title: Running Log
-    icon: 🏃
+    icon: link
     url: /run
