@@ -20,9 +20,11 @@ entries:
             entries:
               - title: unsplash
                 url: https://unsplash.com/@nichiyoshi
-              - title: flickr
-                url: https://www.flickr.com/photos/nichiyoshi/
       - title: SNS
         entries:
           - title: instagram
             url: https://www.instagram.com/nichiyoshi_jp/
+      - title: Blog
+            entries:
+          - title: note
+            url: https://note.com/nichiyoshi
