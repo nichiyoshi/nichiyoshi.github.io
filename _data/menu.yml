@@ -1,30 +1,18 @@
-entries:
-  - title: News!!
-    post_list:
-      limit: 5
-      show_more: true
-      show_more_text: See archive...
-      show_more_url: archive.html
-
-  - title: 自己紹介
-    entries:
-      - title: モットー
-        entries: 
-          - title: Embrace Curiosity, Seek Adventure, Live Excitedly.
-      - title: 趣味
-        entries:
-          - title: ランニング🏃(マラソン/トレイルランニング)
-            url: run  
-          - title: スキューバダイビング🤿 (PADI レスキューダイバー)
-          - title: 街歩き&写真📷
-            entries:
-              - title: unsplash
-                url: https://unsplash.com/@nichiyoshi
-      - title: SNS
-        entries:
-          - title: instagram
-            url: https://www.instagram.com/nichiyoshi_jp/
-      - title: Blog
-        entries:
-          - title: note
-            url: https://note.com/nichiyoshi
+name: Nichi/Nichiyoshi
+pronouns: he/him
+job: Software Engineer
+location: Kanagawa, Japan
+motto: Embrace Curiosity, Seek Adventure, Live Excitedly
+links:
+  - title: Instagram
+    icon: 📷
+    url: https://www.instagram.com/nichiyoshi_jp/
+  - title: My photos on Unsplash
+    icon: 🖼️
+    url: https://unsplash.com/@nichiyoshi
+  - title: Blog on note
+    icon: 📝
+    url: https://note.com/nichiyoshi
+  - title: Running Log
+    icon: 🏃
+    url: /run
