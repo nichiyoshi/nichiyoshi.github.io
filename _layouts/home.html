@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<div class="card">
+  <h1>{{ site.data.menu.name }}</h1>
+  <p class="pronouns">{{ site.data.menu.pronouns }}</p>
+  <p class="info">💼 {{ site.data.menu.job }}</p>
+  <p class="info">📍 {{ site.data.menu.location }}</p>
+  <p class="motto">Motto: "{{ site.data.menu.motto }}"</p>
+  <ul class="links">
+    {%- for link in site.data.menu.links -%}
+      <li><span class="icon">{{ link.icon }}</span><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
+    {%- endfor -%}
+  </ul>
+  {{ content }}
+</div>
