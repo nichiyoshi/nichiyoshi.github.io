@@ -94,28 +94,27 @@
     margin: 0 auto;
   }
   .card {
-    background: #fff7e6;
-    border: 2px solid #8ecae6;
+    background: #f5f5f5;
+    border: 1px solid #f9a8c0;
     border-radius: 32px;
     box-shadow: 0 0 12px rgba(249, 168, 192, 0.6);
     padding: 2.5rem 1.5rem;
     text-align: center;
 
-    h1 { font-size: 2.2rem; margin: 0; }
+    h1 { font-size: clamp(1.5rem, 7vw, 2.2rem); margin: 0; }
     .pronouns { color: #777; margin: 0.2rem 0 2rem; }
-    .info { margin: 1rem 0; }
-    .info .icon { width: 1.2em; height: 1.2em; margin-right: 0.5rem; vertical-align: -0.2em; color: #d6264f; }
+    .info { display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin: 1rem 0; }
     .motto { margin: 2rem 0; }
   }
 
   .card .links {
-    display: inline-block;
     list-style: none;
-    margin: 2rem 0 1rem;
+    margin: 2rem auto 1rem;
     padding: 0;
     text-align: left;
+    width: fit-content;
+    max-width: 100%;
 
-    li { margin: 0.4rem 0; }
-    .icon { width: 1.2em; height: 1.2em; margin-right: 0.6rem; vertical-align: -0.2em; color: #d6264f; }
+    li { display: flex; align-items: center; gap: 0.6rem; margin: 0.6rem 0; }
     a { color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor; }
   }
